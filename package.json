@@ -3,6 +3,9 @@
 	"version": "0.1.0",
 	"description": "A robust TypeScript library for parsing, manipulating, and converting TTML lyrics data.",
 	"author": "xwxfox",
+	"publishConfig": {
+		"access": "public"
+	},
 	"license": "MIT",
 	"type": "module",
 	"main": "./dist/index.cjs",
